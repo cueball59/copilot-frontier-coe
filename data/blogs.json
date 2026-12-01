@@ -1,75 +1,83 @@
 {
-  "generatedAt": "2026-11-30T01:49:02.687Z",
+  "generatedAt": "2026-12-01T09:16:16.853Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 15,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 7,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 7,
-      "checkedAt": "2026-11-30T01:49:02.687Z"
+      "checkedAt": "2026-12-01T09:16:16.853Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "What’s New in Microsoft Copilot | November 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395",
+      "description": "Welcome to the November 2026 edition of What's New in Microsoft Copilot! Every month, we highlight new features and enhancements to keep Microsoft 365 customers up to date with Copilot features that help your users be more productive and ef",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-11-30T16:30:00.000Z"
+    },
     {
       "title": "What's New in Excel (November 2026)",
       "link": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867",
@@ -878,14 +886,6 @@
       "categories": [],
       "source": "Excel Blog (Tech Community)",
       "date": "2026-07-28T17:50:50.000Z"
-    },
-    {
-      "title": "Introducing smarter bot protection in Microsoft Teams meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/introducing-smarter-bot-protection-in-microsoft-teams-meetings/ba-p/4531375",
-      "description": "AI note-taking has become a familiar part of the meeting experience, helping people keep track of important details while staying present in the conversation. But as AI meeting tools have become more common, new challenges have emerged. Bot",
-      "categories": [],
-      "source": "Microsoft Teams Blog (Tech Community)",
-      "date": "2026-07-24T16:24:35.000Z"
     }
   ]
 }
