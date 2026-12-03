@@ -1,75 +1,83 @@
 {
-  "generatedAt": "2026-12-02T15:57:41.522Z",
+  "generatedAt": "2026-12-03T20:26:23.504Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 15,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 5,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 7,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
-      "itemCount": 7,
-      "checkedAt": "2026-12-02T15:57:41.522Z"
+      "itemCount": 6,
+      "checkedAt": "2026-12-03T20:26:23.504Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "What's New in Copilot in SharePoint: December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-december-2026/ba-p/4535424",
+      "description": "Your monthly roundup of what's new in Copilot in SharePoint and OneDrive. This month’s updates are about putting the content you already have to work. You can now save live dashboards as views in your lists and libraries. The reports Copilo",
+      "categories": [],
+      "source": "Microsoft SharePoint Blog (Tech Community)",
+      "date": "2026-12-03T14:00:00.000Z"
+    },
     {
       "title": "Expanding the availability of Copilot",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
@@ -876,16 +884,6 @@
       "categories": [],
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "date": "2026-08-06T13:00:00.000Z"
-    },
-    {
-      "title": "The next measure of AI momentum is work transformed",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
-      "description": "In yesterday’s earnings call, we shared that Microsoft 365 Copilot has surpassed 30 million paid seats, with net seat adds more than doubling quarter over quarter. The post The next measure of AI momentum is work transformed appeared first ",
-      "categories": [
-        "AI"
-      ],
-      "source": "Microsoft 365 Blog",
-      "date": "2026-07-30T12:00:00.000Z"
     }
   ]
 }
