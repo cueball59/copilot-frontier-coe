@@ -1,75 +1,91 @@
 {
-  "generatedAt": "2026-12-08T06:39:54.050Z",
+  "generatedAt": "2026-12-09T04:34:05.658Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 5,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-08T06:39:54.050Z"
+      "checkedAt": "2026-12-09T04:34:05.658Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Extend Copilot with the expertise and systems your business already runs on",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
+      "description": "At Microsoft Ignite last month, we shared how Copilot is expanding with Home, Cowork, Code, Autopilot, and new plugins for functional teams. The most valuable AI at work is grounded in the context of your work, and as organizations become F",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
+      "description": "Every conversation about AI adoption eventually becomes a conversation about trust. Leaders already know Copilot is useful. They want to know whether they can turn it on broadly without losing control of their data. Microsoft Copilot is bui",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-08T16:00:00.000Z"
+    },
     {
       "title": "What's New in Microsoft Teams | October - December 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
@@ -868,22 +884,6 @@
       "categories": [],
       "source": "Microsoft Teams Blog (Tech Community)",
       "date": "2026-08-10T16:23:16.000Z"
-    },
-    {
-      "title": "Take back-to-school tasks off your plate with Microsoft Copilot",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-365-insider-blog/take-back-to-school-tasks-off-your-plate-with-microsoft-copilot/ba-p/4544759",
-      "description": "Back-to-school planning doesn’t stop after the first day of classes. By the second week, your to-do list is already packed with an early dismissal, a practice change, and a form someone forgot to mention until bedtime. The hard part usually",
-      "categories": [],
-      "source": "Microsoft 365 Insider Blog (Tech Community)",
-      "date": "2026-08-06T17:45:00.000Z"
-    },
-    {
-      "title": "Bring your organization’s data into Excel with new Copilot synced connectors",
-      "link": "https://techcommunity.microsoft.com/t5/excel-blog/bring-your-organization-s-data-into-excel-with-new-copilot/ba-p/4544682",
-      "description": "Excel is where people turn data into decisions. But the data you need often lives in other systems, like your engineering backlog, ticketing system, or CRM. Getting that data into Excel usually means exporting files, copying and pasting, or",
-      "categories": [],
-      "source": "Excel Blog (Tech Community)",
-      "date": "2026-08-06T17:30:08.000Z"
     }
   ]
 }
