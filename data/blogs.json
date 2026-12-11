@@ -1,75 +1,83 @@
 {
-  "generatedAt": "2026-12-10T08:44:24.337Z",
+  "generatedAt": "2026-12-11T09:59:15.036Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-10T08:44:24.337Z"
+      "checkedAt": "2026-12-11T09:59:15.036Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Microsoft Copilot Connectors Update: November 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+      "description": "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the conten",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-10T20:42:49.000Z"
+    },
     {
       "title": "Do more in the refreshed OneNote",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365-insider-blog/do-more-in-the-refreshed-onenote/ba-p/4580408",
@@ -876,14 +884,6 @@
       "categories": [],
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "date": "2026-08-13T15:45:00.000Z"
-    },
-    {
-      "title": "Register now for PPCC 2026: Come for the learning, stay for the community",
-      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/08/13/register-now-for-ppcc-2026-come-for-the-learning-stay-for-the-community/",
-      "description": "Whether you’re exploring AI in your business, building with low code, developing professional solutions, or leading enterprise-wide transformation, PPCC is your best opportunity to return to work on Monday ready to make an impact. The post ",
-      "categories": [],
-      "source": "Microsoft Power Platform Blog (Copilot Studio)",
-      "date": "2026-08-13T12:00:00.000Z"
     }
   ]
 }
