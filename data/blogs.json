@@ -1,75 +1,91 @@
 {
-  "generatedAt": "2026-12-15T14:54:42.223Z",
+  "generatedAt": "2026-12-16T09:07:39.920Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-15T14:54:42.223Z"
+      "checkedAt": "2026-12-16T09:07:39.920Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+      "description": "No single model is best at everything. That's why Copilot brings models from multiple providers into one governed experience, so you can pick the model that fits the task and switch when another fits better. Today we're adding more choices.",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-15T20:07:50.000Z"
+    },
+    {
+      "title": "Your plugins, available across all apps",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+      "description": "A customer renewal touches finance, sales, legal, and a business lead. Plugins keep the work connected at each handoff, so nothing is lost or rebuilt along the way. Today, the Microsoft plugin registry is generally available in Word and Exc",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-15T19:20:52.000Z"
+    },
     {
       "title": "What it takes to get maximum ROI from AI Agents",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
@@ -871,22 +887,6 @@
       "categories": [],
       "source": "Microsoft Copilot Studio Blog",
       "date": "2026-09-02T17:30:00.000Z"
-    },
-    {
-      "title": "Copilot in Excel: Bringing clarity to collaborative workbooks",
-      "link": "https://techcommunity.microsoft.com/t5/excel-blog/copilot-in-excel-bringing-clarity-to-collaborative-workbooks/ba-p/4552007",
-      "description": "Spreadsheets rarely stay still. Numbers get updated, formulas change, teammates make edits, and Copilot helps move work forward. But when you come back to a workbook, one question can be surprisingly hard to answer: What changed? Until now,",
-      "categories": [],
-      "source": "Excel Blog (Tech Community)",
-      "date": "2026-09-01T13:00:00.000Z"
-    },
-    {
-      "title": "SharePoint Showcase: 5 Ways Organizations Improve Business Processes with Copilot in SharePoint",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-showcase-5-ways-organizations-improve-business/ba-p/4549704",
-      "description": "AI becomes most impactful when it helps with the work teams already do every day. The challenge is rarely a lack of information. It is turning trusted information into a clear, repeatable process without starting from scratch each time. Tha",
-      "categories": [],
-      "source": "Microsoft SharePoint Blog (Tech Community)",
-      "date": "2026-08-27T16:28:53.000Z"
     }
   ]
 }
