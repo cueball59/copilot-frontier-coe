@@ -1,75 +1,99 @@
 {
-  "generatedAt": "2026-12-16T09:07:39.920Z",
+  "generatedAt": "2026-12-17T01:17:42.759Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T09:07:39.920Z"
+      "checkedAt": "2026-12-17T01:17:42.759Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Your Workbook, Your Call: Review, Filter, and Undo",
+      "link": "https://techcommunity.microsoft.com/t5/excel-blog/your-workbook-your-call-review-filter-and-undo/ba-p/4573869",
+      "description": "Workbooks change constantly. A teammate updates a forecast. Copilot restructures a sheet. A formula gets fixed, then fixed again. When you come back to work, you need to understand what changed and feel confident deciding what stays. Excel ",
+      "categories": [],
+      "source": "Excel Blog (Tech Community)",
+      "date": "2026-12-17T00:47:28.000Z"
+    },
+    {
+      "title": "Find the Right People, Expertise, Context, and Decisions with Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with/ba-p/4582460",
+      "description": "How conversations, meetings, and people information come together in Microsoft Copilot, across the apps your teams already use. Imagine you're back from a week away. Your project is due at the end of the week, and the first question waiting",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-16T16:15:22.000Z"
+    },
+    {
+      "title": "Science Spotlight: AI Models Keep Getting Smarter. Are Your Benchmarks Keeping Up?",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/science-spotlight-ai-models-keep-getting-smarter-are-your/ba-p/4581522",
+      "description": "Welcome to the first post in Science Spotlight, a new series featuring cutting-edge AI research from the applied science team behind OneDrive and SharePoint. In each post, we'll take you behind the science that goes into our products, inclu",
+      "categories": [],
+      "source": "Microsoft SharePoint Blog (Tech Community)",
+      "date": "2026-12-16T14:00:00.000Z"
+    },
     {
       "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
@@ -863,30 +887,6 @@
       "categories": [],
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "date": "2026-09-10T11:32:05.000Z"
-    },
-    {
-      "title": "PPCC 2026: Bringing AI and your business processes together",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
-      "description": "Every enterprise runs on business processes, but it’s the people that provide judgment, manage exceptions, and often connect systems that were never designed to work together. The post PPCC 2026: Bringing AI and your business processes toge",
-      "categories": [],
-      "source": "Microsoft Power Platform Blog (Copilot Studio)",
-      "date": "2026-09-03T12:00:00.000Z"
-    },
-    {
-      "title": "What's New in Copilot in SharePoint: September 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-september-2026/ba-p/4535422",
-      "description": "Your monthly roundup of what's new in Copilot in SharePoint. Copilot in SharePoint helps you do more with your content — ask questions, run workflows, and create sites, pages, interactive reports, and Office files using natural language. Th",
-      "categories": [],
-      "source": "Microsoft SharePoint Blog (Tech Community)",
-      "date": "2026-09-02T23:26:40.000Z"
-    },
-    {
-      "title": "New and improved: GitHub Copilot harness, agent skills, and richer context",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/",
-      "description": "Explore the latest Copilot Studio updates, including the GitHub Copilot harness and new ways for agents to use skills, enterprise knowledge, and more. The post New and improved: GitHub Copilot harness, agent skills, and richer context appea",
-      "categories": [],
-      "source": "Microsoft Copilot Studio Blog",
-      "date": "2026-09-02T17:30:00.000Z"
     }
   ]
 }
