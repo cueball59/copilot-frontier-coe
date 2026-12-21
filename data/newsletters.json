@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-15T10:15:31.861Z",
+  "generatedAt": "2026-12-21T21:14:37.308Z",
   "count": 24,
   "editions": [
+    {
+      "id": "2026-W52",
+      "year": 2026,
+      "week": 52,
+      "dateLabel": "December 24, 2026",
+      "prompt": {
+        "title": "Build a project tracker",
+        "text": "From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc."
+      },
+      "tip": {
+        "app": "Loop / Pages",
+        "tip": "Promote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content."
+      },
+      "capability": {
+        "name": "Copilot Cowork",
+        "text": "Describe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
+      },
+      "roadmap": {
+        "title": "Work IQ: Execute (Recipes)",
+        "status": "In development",
+        "description": "Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570866"
+      },
+      "reads": [
+        {
+          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+        },
+        {
+          "title": "Now available: Work IQ context enhancements for agents",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
+        }
+      ],
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 24, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Work IQ: Execute (Recipes) (In development)\nEnable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570866\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+    },
     {
       "id": "2026-W51",
       "year": 2026,
@@ -21,22 +57,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "SharePoint Site Builder",
+        "title": "Work IQ: Granular MCP policies",
         "status": "In development",
-        "description": "This feature enables users to easily create new SharePoint sites with Copilot. Users can review and confirm a clear site plan before Copilot builds the site.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576708"
+        "description": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570671"
       },
       "reads": [
         {
-          "title": "What it takes to get maximum ROI from AI Agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453"
+          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
         },
         {
-          "title": "Every business needs AI FinOps. Here’s what to look for.",
-          "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/"
+          "title": "Now available: Work IQ context enhancements for agents",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — SharePoint Site Builder (In development)\nThis feature enables users to easily create new SharePoint sites with Copilot. Users can review and confirm a clear site plan before Copilot builds the site.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576708\n\nWORTH A READ\n- What it takes to get maximum ROI from AI Agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453\n- Every business needs AI FinOps. Here’s what to look for. — https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Work IQ: Granular MCP policies (In development)\nProvide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570671\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W50",
@@ -57,22 +93,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program"
       },
       "roadmap": {
-        "title": "Dynamics 365 Finance: Expand localization in LATAM countries for Argentina",
+        "title": "Work IQ: Listen",
         "status": "In development",
-        "description": "With the release of Argentina, we are finalizing the LATAM expansion. Out-of-the-box localization is now available for 14 countries in the region through the cross-LATAM localization framework, in addition to Brazil and Mexico. The country localization indicated below is provisional and may change prior to general availability. Additionally, not all of the following capabilities might be available for preview. The Argentina-specific scope for this release includes: Sales tax (VAT and provincial taxes): tax determination and calculation, import of taxpayer registers (padrones), and certificate of tax situation for customers. Withholding tax (vendor payments): withholding tax determination and calculation. Regulatory reporting: Argentina tax reports moved to Electronic Reporting (ER). ARCA VAT reports required by IVA Simple, covering sales, purchases, imports, other fiscal debit and credit items, withholdings, and perceptions, to register VAT operations monthly and submit the VAT return through Portal IVA SICORE : National Withholding and Perception Tax Transactions TXT/excel file SIRE (SUSS) : SUSS Withholdings (Retenciones de Seguridad Social) TXT/excel file. SIFERE : Withholding tax (Retenciones) TXT/excel - Perceptions (Percepciones) TXT/excel - Bank Collections Recaudaciones Bancarias) TXT/excel - Customs Perceptions (Percepciones Aduaneras) TXT/excel SIRCAR : Gross Income Tax Withholdings TXT /excel file. Gross Income Tax Perceptions TXT /excel file. E-ARCIBA : Gross Income Tax Withholdings/Tax Collections (Perceptions) file. ARBA Tax Collection Agents : IIBB Perceptions (Percepciones) TXT/excel file. IIBB Withholdings (Retenciones) TXT/excel file. Electronic invoicing: Out of scope for the preview release",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577891"
+        "description": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867"
       },
       "reads": [
         {
-          "title": "What it takes to get maximum ROI from AI Agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453"
+          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
         },
         {
-          "title": "Every business needs AI FinOps. Here’s what to look for.",
-          "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/"
+          "title": "Now available: Work IQ context enhancements for agents",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Dynamics 365 Finance: Expand localization in LATAM countries for Argentina (In development)\nWith the release of Argentina, we are finalizing the LATAM expansion. Out-of-the-box localization is now available for 14 countries in the region through the cross-LATAM localization framework, in addition to Brazil and Mexico. The country localization indicated below is provisional and may change prior to general availability. Additionally, not all of the following capabilities might be available for preview. The Argentina-specific scope for this release includes: Sales tax (VAT and provincial taxes): tax determination and calculation, import of taxpayer registers (padrones), and certificate of tax situation for customers. Withholding tax (vendor payments): withholding tax determination and calculation. Regulatory reporting: Argentina tax reports moved to Electronic Reporting (ER). ARCA VAT reports required by IVA Simple, covering sales, purchases, imports, other fiscal debit and credit items, withholdings, and perceptions, to register VAT operations monthly and submit the VAT return through Portal IVA SICORE : National Withholding and Perception Tax Transactions TXT/excel file SIRE (SUSS) : SUSS Withholdings (Retenciones de Seguridad Social) TXT/excel file. SIFERE : Withholding tax (Retenciones) TXT/excel - Perceptions (Percepciones) TXT/excel - Bank Collections Recaudaciones Bancarias) TXT/excel - Customs Perceptions (Percepciones Aduaneras) TXT/excel SIRCAR : Gross Income Tax Withholdings TXT /excel file. Gross Income Tax Perceptions TXT /excel file. E-ARCIBA : Gross Income Tax Withholdings/Tax Collections (Perceptions) file. ARBA Tax Collection Agents : IIBB Perceptions (Percepciones) TXT/excel file. IIBB Withholdings (Retenciones) TXT/excel file. Electronic invoicing: Out of scope for the preview release\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577891\n\nWORTH A READ\n- What it takes to get maximum ROI from AI Agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453\n- Every business needs AI FinOps. Here’s what to look for. — https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Work IQ: Listen (In development)\nEnable agents to listen for supported Work IQ events and respond as relevant changes occur.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W49",
@@ -93,22 +129,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "Microsoft Contact Center Intelligence: Knowledge",
+        "title": "Business Skill learning from your system",
         "status": "In development",
-        "description": "Knowledge sources ground your agent's responses in enterprise data. When you add knowledge sources, agents can use enterprise data from Power Platform, Dynamics 365 data, websites, and external systems. By using knowledge sources, your agents can provide relevant information and insights for your customers. You can incorporate knowledge sources into agents during their initial creation, or add them after the agent is created. Published agents that contain knowledge use the configured knowledge sources to ground the published agent. You can incorporate knowledge at the agent level, in the Knowledge page, or at the topic level, with a generative answers node in an agent topic.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575275"
+        "description": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976"
       },
       "reads": [
         {
-          "title": "What it takes to get maximum ROI from AI Agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453"
+          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
         },
         {
-          "title": "Every business needs AI FinOps. Here’s what to look for.",
-          "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/"
+          "title": "Now available: Work IQ context enhancements for agents",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 3, 2026)\n\nPROMPT OF THE WEEK — Prep me for a 1:1\n\"Using our recent emails, chats, and shared files, prepare me for my 1:1 with [name]. Summarize what we last agreed, what's outstanding, and suggest three thoughtful questions to ask.\"\n\nCOPILOT IN OUTLOOK\nTry 'summarize this email thread', 'draft a reply that politely declines', or 'turn this email into a meeting agenda'. Coaching tips can also score your draft for tone, clarity, and reader sentiment before you send.\n\nFRONTIER SPOTLIGHT — Agentic Copilot in Outlook\nCopilot can carry out multi-step inbox and calendar tasks over time — triaging email, organizing messages, and resolving meeting conflicts.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Microsoft Contact Center Intelligence: Knowledge (In development)\nKnowledge sources ground your agent's responses in enterprise data. When you add knowledge sources, agents can use enterprise data from Power Platform, Dynamics 365 data, websites, and external systems. By using knowledge sources, your agents can provide relevant information and insights for your customers. You can incorporate knowledge sources into agents during their initial creation, or add them after the agent is created. Published agents that contain knowledge use the configured knowledge sources to ground the published agent. You can incorporate knowledge at the agent level, in the Knowledge page, or at the topic level, with a generative answers node in an agent topic.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575275\n\nWORTH A READ\n- What it takes to get maximum ROI from AI Agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453\n- Every business needs AI FinOps. Here’s what to look for. — https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 3, 2026)\n\nPROMPT OF THE WEEK — Prep me for a 1:1\n\"Using our recent emails, chats, and shared files, prepare me for my 1:1 with [name]. Summarize what we last agreed, what's outstanding, and suggest three thoughtful questions to ask.\"\n\nCOPILOT IN OUTLOOK\nTry 'summarize this email thread', 'draft a reply that politely declines', or 'turn this email into a meeting agenda'. Coaching tips can also score your draft for tone, clarity, and reader sentiment before you send.\n\nFRONTIER SPOTLIGHT — Agentic Copilot in Outlook\nCopilot can carry out multi-step inbox and calendar tasks over time — triaging email, organizing messages, and resolving meeting conflicts.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Business Skill learning from your system (In development)\nTurn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W48",
@@ -829,42 +865,6 @@
         }
       ],
       "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 16, 2026)\n\nPROMPT OF THE WEEK — Catch me up\n\"I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in.\"\n\nCOPILOT IN ONENOTE\nAsk Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps.\n\nFRONTIER SPOTLIGHT — Copilot Notebooks\nPull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — [Copilot Extensibility] Users in DoD will be able to use custom engine agents (In development)\nUsers in DoD will be able to use custom engine agents.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503772\n\nWORTH A READ\n- What’s New in Microsoft 365 Copilot | July 2026 — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/what-s-new-in-microsoft-365-copilot-july-2026/ba-p/4538332\n- More control over web grounding with Domain Exclusion for Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/more-control-over-web-grounding-with-domain-exclusion-for/ba-p/4540151\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
-    },
-    {
-      "id": "2026-W28",
-      "year": 2026,
-      "week": 28,
-      "dateLabel": "July 9, 2026",
-      "prompt": {
-        "title": "Build a project tracker",
-        "text": "From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc."
-      },
-      "tip": {
-        "app": "Loop / Pages",
-        "tip": "Promote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content."
-      },
-      "capability": {
-        "name": "Copilot Cowork",
-        "text": "Describe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
-      },
-      "roadmap": {
-        "title": "Microsoft Teams: Unified Agent and App Installation Management Across Microsoft 365 and Teams Admin Center",
-        "status": "In development",
-        "description": "Administrators using the Microsoft 365 admin center and Teams admin center will be able to apply app and agent installation changes once and have them consistently enforced across Teams, Outlook, and Microsoft 365 Copilot. Previously, installation changes made in the Microsoft 365 admin center only applied to Outlook and Microsoft 365, while changes made in the Teams admin center only applied to Teams. With this update, app and agent installation is unified across all supported surfaces, enabling a more consistent and streamlined admin experience.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567883"
-      },
-      "reads": [
-        {
-          "title": "1 million documents to 300+agents: Building an enterprise-scale Microsoft 365 Copilot connector",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/1-million-documents-to-300-agents-building-an-enterprise-scale/ba-p/4540155"
-        },
-        {
-          "title": "Join Us Live: Understanding Copilot Cowork and Managing Copilot Credits",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/join-us-live-understanding-copilot-cowork-and-managing-copilot/ba-p/4537935"
-        }
-      ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 9, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Microsoft Teams: Unified Agent and App Installation Management Across Microsoft 365 and Teams Admin Center (In development)\nAdministrators using the Microsoft 365 admin center and Teams admin center will be able to apply app and agent installation changes once and have them consistently enforced across Teams, Outlook, and Microsoft 365 Copilot. Previously, installation changes made in the Microsoft 365 admin center only applied to Outlook and Microsoft 365, while changes made in the Teams admin center only applied to Teams. With this update, app and agent installation is unified across all supported surfaces, enabling a more consistent and streamlined admin experience.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567883\n\nWORTH A READ\n- 1 million documents to 300+agents: Building an enterprise-scale Microsoft 365 Copilot connector — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/1-million-documents-to-300-agents-building-an-enterprise-scale/ba-p/4540155\n- Join Us Live: Understanding Copilot Cowork and Managing Copilot Credits — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/join-us-live-understanding-copilot-cowork-and-managing-copilot/ba-p/4537935\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     }
   ]
 }
