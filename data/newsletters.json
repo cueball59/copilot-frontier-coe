@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-21T21:14:37.308Z",
+  "generatedAt": "2026-12-28T22:52:51.104Z",
   "count": 24,
   "editions": [
+    {
+      "id": "2026-W53",
+      "year": 2026,
+      "week": 53,
+      "dateLabel": "December 31, 2026",
+      "prompt": {
+        "title": "Catch me up",
+        "text": "I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in."
+      },
+      "tip": {
+        "app": "OneNote",
+        "tip": "Ask Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps."
+      },
+      "capability": {
+        "name": "Copilot Notebooks",
+        "text": "Pull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
+      },
+      "roadmap": {
+        "title": "Dynamics 365 Business Central: Expense Agent - Log the expense in a case of lost receipt",
+        "status": "In development",
+        "description": "Expense Agent helps employees keep expense submissions moving when an original receipt is unavailable. It guides employees through providing the information needed to support the expense, generates supporting documentation from those details, and enables them to continue the reimbursement process without manually creating replacement documentation. Benefits • Provides a guided process for documenting expenses when receipts are lost or unavailable. • Reduces manual effort by automatically generating supporting documentation from employee-provided information. • Creates a more consistent lost-receipt process for employees and finance teams.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573603"
+      },
+      "reads": [
+        {
+          "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+        },
+        {
+          "title": "How we're building a better Copilot for legal work",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404"
+        }
+      ],
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 31, 2026)\n\nPROMPT OF THE WEEK — Catch me up\n\"I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in.\"\n\nCOPILOT IN ONENOTE\nAsk Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps.\n\nFRONTIER SPOTLIGHT — Copilot Notebooks\nPull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Dynamics 365 Business Central: Expense Agent - Log the expense in a case of lost receipt (In development)\nExpense Agent helps employees keep expense submissions moving when an original receipt is unavailable. It guides employees through providing the information needed to support the expense, generates supporting documentation from those details, and enables them to continue the reimbursement process without manually creating replacement documentation. Benefits • Provides a guided process for documenting expenses when receipts are lost or unavailable. • Reduces manual effort by automatically generating supporting documentation from employee-provided information. • Creates a more consistent lost-receipt process for employees and finance teams.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573603\n\nWORTH A READ\n- Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239\n- How we're building a better Copilot for legal work — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+    },
     {
       "id": "2026-W52",
       "year": 2026,
@@ -21,22 +57,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "Work IQ: Execute (Recipes)",
+        "title": "Dynamics 365 Business Central: Expense Agent - Create expense with no attachment",
         "status": "In development",
-        "description": "Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570866"
+        "description": "Save time when recording lower-value expenses by creating them in Expense Agent without an attachment when the amount is below the limit you set on the Expense Agent Setup page. This gives you the flexibility to record qualifying expenses even when a receipt or supporting document isn’t available. Benefits • Create qualifying expenses without requiring an attachment at the time of submission. • Set the amount limit that determines when an attachment isn’t required. • Record expenses below the configured limit even when a receipt or supporting document isn’t available.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573604"
       },
       "reads": [
         {
-          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+          "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
         },
         {
-          "title": "Now available: Work IQ context enhancements for agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
+          "title": "How we're building a better Copilot for legal work",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 24, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Work IQ: Execute (Recipes) (In development)\nEnable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570866\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 24, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Dynamics 365 Business Central: Expense Agent - Create expense with no attachment (In development)\nSave time when recording lower-value expenses by creating them in Expense Agent without an attachment when the amount is below the limit you set on the Expense Agent Setup page. This gives you the flexibility to record qualifying expenses even when a receipt or supporting document isn’t available. Benefits • Create qualifying expenses without requiring an attachment at the time of submission. • Set the amount limit that determines when an attachment isn’t required. • Record expenses below the configured limit even when a receipt or supporting document isn’t available.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573604\n\nWORTH A READ\n- Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239\n- How we're building a better Copilot for legal work — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W51",
@@ -57,22 +93,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "Work IQ: Granular MCP policies",
+        "title": "Dynamics 365 Business Central: Expense Agent - Enable approving limits and alternate approvers when primary is not available",
         "status": "In development",
-        "description": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570671"
+        "description": "Keep expense approvals moving when primary approvers are unavailable or when requests exceed their approval limits. Organizations can set a maximum approval amount—or unlimited approval authority—for each approver, designate a next approver for requests above that limit, and assign alternate approvers as temporary or scheduled backups. Approval requests can route to an alternate approver during periods of unavailability while following the same approval processes and controls. Benefits • Set approval limits for each approver and route requests that exceed those limits to a designated next approver. • Assign alternate approvers for ad hoc needs or planned periods of absence to help maintain approval continuity. • Reduce delays for employees submitting expenses by keeping approval requests moving when the primary approver is unavailable.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573605"
       },
       "reads": [
         {
-          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+          "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
         },
         {
-          "title": "Now available: Work IQ context enhancements for agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
+          "title": "How we're building a better Copilot for legal work",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Work IQ: Granular MCP policies (In development)\nProvide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570671\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Dynamics 365 Business Central: Expense Agent - Enable approving limits and alternate approvers when primary is not available (In development)\nKeep expense approvals moving when primary approvers are unavailable or when requests exceed their approval limits. Organizations can set a maximum approval amount—or unlimited approval authority—for each approver, designate a next approver for requests above that limit, and assign alternate approvers as temporary or scheduled backups. Approval requests can route to an alternate approver during periods of unavailability while following the same approval processes and controls. Benefits • Set approval limits for each approver and route requests that exceed those limits to a designated next approver. • Assign alternate approvers for ad hoc needs or planned periods of absence to help maintain approval continuity. • Reduce delays for employees submitting expenses by keeping approval requests moving when the primary approver is unavailable.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573605\n\nWORTH A READ\n- Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239\n- How we're building a better Copilot for legal work — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W50",
@@ -93,22 +129,22 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program"
       },
       "roadmap": {
-        "title": "Work IQ: Listen",
+        "title": "Dynamics 365 Business Central: Expense Agent - Add tags for expenses as submitter",
         "status": "In development",
-        "description": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867"
+        "description": "Make expenses easier to organize and categorize by adding relevant tags when you create or edit expenses in the web application. Add one or more custom tags to capture business, project, event, or other dimensional context beyond standard expense fields. Benefits • Add one or more custom tags while creating or editing an expense. • Capture relevant business, project, event, or other dimensional context with expense records. • Organize and categorize expenses beyond standard expense fields.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573606"
       },
       "reads": [
         {
-          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376"
+          "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
         },
         {
-          "title": "Now available: Work IQ context enhancements for agents",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052"
+          "title": "How we're building a better Copilot for legal work",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Work IQ: Listen (In development)\nEnable agents to listen for supported Work IQ events and respond as relevant changes occur.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867\n\nWORTH A READ\n- Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376\n- Now available: Work IQ context enhancements for agents — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Dynamics 365 Business Central: Expense Agent - Add tags for expenses as submitter (In development)\nMake expenses easier to organize and categorize by adding relevant tags when you create or edit expenses in the web application. Add one or more custom tags to capture business, project, event, or other dimensional context beyond standard expense fields. Benefits • Add one or more custom tags while creating or editing an expense. • Capture relevant business, project, event, or other dimensional context with expense records. • Organize and categorize expenses beyond standard expense fields.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573606\n\nWORTH A READ\n- Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239\n- How we're building a better Copilot for legal work — https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W49",
@@ -829,42 +865,6 @@
         }
       ],
       "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 23, 2026)\n\nPROMPT OF THE WEEK — Stress-test my thinking\n\"Act as a skeptical reviewer. Here is my plan for [topic]. Identify the three weakest assumptions, what could go wrong, and what evidence would change your mind.\"\n\nCOPILOT IN WORD\nAsk Copilot to 'draft a [document type] from these bullet points', then 'add a section on [topic]' and 'rewrite the intro to be more concise'. Reference an existing file with the / command to ground it in your own content.\n\nFRONTIER SPOTLIGHT — Microsoft Scout\nAn AI desktop app that stays connected to your priorities, monitors what matters, and moves work forward across the Microsoft 365 apps you use every day.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Copilot memory in Researcher (In development)\nCopilot memory within Researcher brings forward relevant context from your past interactions—helping ground insights, personalize outputs, and reduce repetitive setup as you explore complex topics.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=562996\n\nWORTH A READ\n- ICYMI: Partner Blog | From AI curiosity to Copilot adoption in 30 days — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/icymi-partner-blog-from-ai-curiosity-to-copilot-adoption-in-30/ba-p/4544027\n- Update: Domain Exclusion for Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/update-domain-exclusion-for-microsoft-365-copilot/ba-p/4543648\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
-    },
-    {
-      "id": "2026-W29",
-      "year": 2026,
-      "week": 29,
-      "dateLabel": "July 16, 2026",
-      "prompt": {
-        "title": "Catch me up",
-        "text": "I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in."
-      },
-      "tip": {
-        "app": "OneNote",
-        "tip": "Ask Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps."
-      },
-      "capability": {
-        "name": "Copilot Notebooks",
-        "text": "Pull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
-      },
-      "roadmap": {
-        "title": "[Copilot Extensibility] Users in DoD will be able to use custom engine agents",
-        "status": "In development",
-        "description": "Users in DoD will be able to use custom engine agents.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503772"
-      },
-      "reads": [
-        {
-          "title": "What’s New in Microsoft 365 Copilot | July 2026",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/what-s-new-in-microsoft-365-copilot-july-2026/ba-p/4538332"
-        },
-        {
-          "title": "More control over web grounding with Domain Exclusion for Microsoft 365 Copilot",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/more-control-over-web-grounding-with-domain-exclusion-for/ba-p/4540151"
-        }
-      ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 16, 2026)\n\nPROMPT OF THE WEEK — Catch me up\n\"I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in.\"\n\nCOPILOT IN ONENOTE\nAsk Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps.\n\nFRONTIER SPOTLIGHT — Copilot Notebooks\nPull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — [Copilot Extensibility] Users in DoD will be able to use custom engine agents (In development)\nUsers in DoD will be able to use custom engine agents.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503772\n\nWORTH A READ\n- What’s New in Microsoft 365 Copilot | July 2026 — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/what-s-new-in-microsoft-365-copilot-july-2026/ba-p/4538332\n- More control over web grounding with Domain Exclusion for Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/more-control-over-web-grounding-with-domain-exclusion-for/ba-p/4540151\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     }
   ]
 }
