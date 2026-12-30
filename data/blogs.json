@@ -1,75 +1,83 @@
 {
-  "generatedAt": "2026-12-29T02:46:38.851Z",
+  "generatedAt": "2026-12-30T01:12:34.948Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-29T02:46:38.851Z"
+      "checkedAt": "2026-12-30T01:12:34.948Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "2026 Year in Review",
+      "link": "https://techcommunity.microsoft.com/t5/excel-blog/2026-year-in-review/ba-p/4573870",
+      "description": "Excel in 2026: A Year of Community, Capability, and Copilot As 2026 comes to a close, one thing is clear: Excel is no longer just where you analyze work. It's where work gets done. And more importantly, it's where a global community comes t",
+      "categories": [],
+      "source": "Excel Blog (Tech Community)",
+      "date": "2026-12-29T16:19:22.000Z"
+    },
     {
       "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239",
@@ -876,14 +884,6 @@
       ],
       "source": "Microsoft 365 Blog",
       "date": "2026-09-15T15:00:00.000Z"
-    },
-    {
-      "title": "Expanding model choice in Copilot with Grok",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-model-choice-in-copilot-with-grok/ba-p/4555749",
-      "description": "Today we are expanding model choice in Copilot with the addition of Grok models from SpaceXAI 1 . This continues our commitment to bring the latest AI innovation in the industry to Copilot, tuned for work and tailored to business needs. Add",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-15T00:41:27.000Z"
     }
   ]
 }
